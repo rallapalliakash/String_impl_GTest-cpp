@@ -1,0 +1,47 @@
+Start testing: Apr 15 13:47 UTC
+----------------------------------------------------------
+1/1 Testing: StringTests
+1/1 Test: StringTests
+Command: "/workspaces/String_impl_GTest-cpp/build/test_string"
+Directory: /workspaces/String_impl_GTest-cpp/build
+"StringTests" start time: Apr 15 13:47 UTC
+Output:
+----------------------------------------------------------
+Running main() from /workspaces/String_impl_GTest-cpp/googletest/googletest/src/gtest_main.cc
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from StringTest
+[ RUN      ] StringTest.DefaultConstructor
+[       OK ] StringTest.DefaultConstructor (0 ms)
+[ RUN      ] StringTest.ParameterizedConstructor
+[       OK ] StringTest.ParameterizedConstructor (0 ms)
+[ RUN      ] StringTest.CopyConstructor
+[       OK ] StringTest.CopyConstructor (0 ms)
+[ RUN      ] StringTest.AssignmentOperator
+[       OK ] StringTest.AssignmentOperator (0 ms)
+[ RUN      ] StringTest.SizeFunction
+[       OK ] StringTest.SizeFunction (0 ms)
+[ RUN      ] StringTest.CStringFunction
+[       OK ] StringTest.CStringFunction (0 ms)
+[ RUN      ] StringTest.AppendNormal
+[       OK ] StringTest.AppendNormal (0 ms)
+[ RUN      ] StringTest.CompareEqual
+[       OK ] StringTest.CompareEqual (0 ms)
+[ RUN      ] StringTest.CompareLess
+[       OK ] StringTest.CompareLess (0 ms)
+[ RUN      ] StringTest.CompareGreater
+[       OK ] StringTest.CompareGreater (0 ms)
+[----------] 10 tests from StringTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 10 tests.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"StringTests" end time: Apr 15 13:47 UTC
+"StringTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 15 13:47 UTC

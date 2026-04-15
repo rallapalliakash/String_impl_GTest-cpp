@@ -1,0 +1,15 @@
+<!-- 
+rm -rf build    - to clean the build files 
+mkdir build     - to add build file
+cd build 
+cmake ..        - reads cmakelists and prepares build system 
+cmake --build . - build setup: creates .exe files )
+                      This will create: . app.exe
+                                        . test_string.exe
+
+./main          - Expected output from main.cpp
+./test_string   - Expected based on test_string file
+ctest           - This runs tests via CMake’s testing system(runs all the tests)
+ctest -V        - If you want detailed output in ctest ,Shows full Google Test logs
+
+-->

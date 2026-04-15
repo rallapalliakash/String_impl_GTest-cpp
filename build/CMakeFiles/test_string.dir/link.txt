@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_string.dir/test_string.cpp.o CMakeFiles/test_string.dir/StringImpl.cpp.o -o test_string  lib/libgtest.a lib/libgtest_main.a lib/libgtest.a 
